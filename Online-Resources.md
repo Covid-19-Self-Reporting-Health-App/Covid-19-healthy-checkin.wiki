@@ -1,9 +1,10 @@
-[Home](https://github.com/Covid-19-Self-Reporting-Health-App/Covid-19-healthy-checkin/wiki)
-**Styling**
+## [Home](https://github.com/Covid-19-Self-Reporting-Health-App/Covid-19-healthy-checkin/wiki)
+
+### Styling
 
 * [nativebase](https://docs.nativebase.io/)
 
-**Radar Charts**
+### Radar Charts
 
 * [pathjs-charts](https://github.com/capitalone/react-native-pathjs-charts)
 
